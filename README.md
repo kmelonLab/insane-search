@@ -2,6 +2,11 @@
 
 이 폴더는 현재 저장소의 `skills/insane-search` 스킬을 다른 에이전트 모듈에 누락 없이 포함하기 위한 내보내기 묶음이다.
 
+github (original)
+https://github.com/fivetaku/insane-search
+
+
+
 ## 포함된 패키지
 
 - `claude/`: Claude Code 플러그인 루트로 사용할 수 있는 독립 복사본
