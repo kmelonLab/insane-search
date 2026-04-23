@@ -1,0 +1,62 @@
+{
+  "name": "insane-search",
+  "version": "0.3.1",
+  "description": "Platform-specific access strategies for Codex CLI and other AI agents. Helps retrieve blocked or hard-to-read web content with public APIs, Jina Reader, yt-dlp, curl_cffi TLS impersonation, and optional Playwright MCP fallback.",
+  "author": {
+    "name": "fivetaku",
+    "url": "https://github.com/fivetaku"
+  },
+  "homepage": "https://github.com/fivetaku/insane-search",
+  "repository": "https://github.com/fivetaku/insane-search",
+  "license": "MIT",
+  "keywords": [
+    "web-access",
+    "search",
+    "webfetch",
+    "bypass",
+    "jina",
+    "yt-dlp",
+    "twitter",
+    "reddit",
+    "youtube",
+    "naver",
+    "bluesky",
+    "github",
+    "arxiv",
+    "medium",
+    "hacker-news",
+    "mastodon",
+    "threads",
+    "stackoverflow",
+    "dcinside",
+    "fmkorea",
+    "coupang",
+    "linkedin",
+    "yozm",
+    "curl_cffi",
+    "tls-impersonation",
+    "playwright",
+    "amp-cache",
+    "archive"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Insane Search",
+    "shortDescription": "Recover web content when normal access is blocked",
+    "longDescription": "Insane Search gives Codex CLI a structured escalation playbook for blocked or hard-to-read web content: public endpoint indexes, Jina Reader, URL variants, yt-dlp, RSS, cache/archive sidecars, curl_cffi TLS impersonation, metadata extraction, and optional Playwright MCP browser fallback.",
+    "developerName": "fivetaku",
+    "category": "Research",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://github.com/fivetaku/insane-search",
+    "defaultPrompt": [
+      "Use insane-search to retrieve this blocked URL.",
+      "Use insane-search to summarize this YouTube video.",
+      "Use insane-search to search X, Reddit, Naver, or LinkedIn."
+    ],
+    "brandColor": "#111111",
+    "screenshots": []
+  }
+}

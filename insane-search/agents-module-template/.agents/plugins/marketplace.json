@@ -1,0 +1,20 @@
+{
+  "name": "insane-search-agents-module",
+  "interface": {
+    "displayName": "Insane Search Agents Module"
+  },
+  "plugins": [
+    {
+      "name": "insane-search",
+      "source": {
+        "source": "local",
+        "path": "./plugins/insane-search"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Insane Search"
+  short_description: "Recover content when web access is blocked"
+  default_prompt: "Use $insane-search to retrieve and summarize a blocked URL."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "name": "insane-search-local",
+  "interface": {
+    "displayName": "Insane Search Local"
+  },
+  "plugins": [
+    {
+      "name": "insane-search",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    }
+  ]
+}
